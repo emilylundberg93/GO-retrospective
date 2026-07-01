@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Growth Ortho Retrospective</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F5F4F0;
+    --bone: #FFFFFF;
+    --signal: #C5DB5F;
+    --found: #87CAB7;
+    --slate: #141414;
+    --muted: #5c5c57;
+    --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: "DM Mono", ui-monospace, monospace;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--slate);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 40px 24px 64px; }
+
+  /* Header */
+  .header {
+    background: var(--slate);
+    color: var(--cream);
+    border-radius: 16px;
+    padding: 36px 40px;
+    margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--signal);
+    text-transform: uppercase;
+    margin: 0 0 14px;
+  }
+  .header h1 {
+    font-family: var(--sans);
+    font-weight: 300;
+    font-size: 40px;
+    letter-spacing: -1.5px;
+    margin: 0 0 10px;
+    line-height: 1.1;
+  }
+  .header .meta {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: #b8b8b2;
+    letter-spacing: 0.4px;
+  }
+
+  .intro { font-size: 15.5px; color: var(--slate); margin: 0 0 20px; }
+
+  /* Summary of themes */
+  .summary {
+    background: var(--slate);
+    color: var(--cream);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 34px;
+    display: grid;
+    gap: 14px;
+  }
+  .summary .row { display: flex; gap: 16px; align-items: baseline; }
+  .summary .num {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--signal);
+    flex-shrink: 0;
+  }
+  .summary .row p { margin: 0; font-size: 15px; }
+
+  /* Section headings */
+  h2.section {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 21px;
+    letter-spacing: -0.3px;
+    margin: 34px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.25;
+  }
+  h2.section .num {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--slate);
+    background: var(--signal);
+    width: 30px; height: 30px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .went-well { border-left: 4px solid var(--found); }
+
+  .card {
+    background: var(--bone);
+    border-radius: 14px;
+    padding: 8px 26px 20px;
+    margin-bottom: 8px;
+  }
+  .label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 20px 0 6px;
+  }
+  .label.happened { color: #a8433b; }
+  .label.forward { color: #5a8f79; }
+
+  ul { margin: 6px 0 4px; padding-left: 20px; }
+  li { margin: 7px 0; font-size: 14.5px; }
+  li b { font-weight: 600; }
+
+  .owner {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    color: var(--slate);
+    background: var(--found);
+    padding: 1px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .footer {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.6px;
+    color: var(--muted);
+    text-align: right;
+    margin-top: 36px;
+  }
+  @media (max-width: 560px) {
+    .header h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <p class="eyebrow">Found.ai &middot; Engagement Retrospective</p>
+    <h1>Growth Ortho retrospective.</h1>
+    <p class="meta">PREPARED FOR EVAN &nbsp;&middot;&nbsp; JULY 1, 2026 &nbsp;&middot;&nbsp; OWNERS: EMILY &amp; KEVIN</p>
+  </div>
+
+  <p class="intro">Our first full engagement surfaced repeatable lessons across five themes. The fundamentals worked; the friction was in understanding the messiness of the data and in getting domain expertise engaged early enough to distill what mattered.</p>
+
+  <div class="summary">
+    <div class="row"><span class="num">01</span><p>Get direct access early, and know the data's blind spots.</p></div>
+    <div class="row"><span class="num">02</span><p>Early access to domain expertise distills the insights that matter.</p></div>
+    <div class="row"><span class="num">03</span><p>Scope to the right number, not the biggest number.</p></div>
+    <div class="row"><span class="num">04</span><p>Define task-level ownership and align at kickoff.</p></div>
+    <div class="row"><span class="num">05</span><p>Our capture stack is the edge; manage source-system limits.</p></div>
+  </div>
+
+  <h2 class="section">What went well.</h2>
+  <div class="card went-well">
+    <ul>
+      <li><b>Speed to insight.</b> Clean data plus our tooling produced a full diagnostic and deck in roughly a day.</li>
+      <li><b>Strong executive champion.</b> Jamie is a friendly sponsor who can unlock decisions and help us build a case study.</li>
+      <li><b>Capture tooling proved out.</b> We mapped workflows end-to-end and built reusable patterns (e.g., PHI redaction) for future engagements.</li>
+      <li><b>Direct system access unlocked more than data.</b> Direct Rivet login gave schema clarity and let us encode the ontology into the intelligence engine.</li>
+    </ul>
+  </div>
+
+  <h2 class="section"><span class="num">1</span>Get direct access early, and know the data's blind spots.</h2>
+  <div class="card">
+    <p class="label happened">What happened</p>
+    <ul>
+      <li>~3 weeks post-kickoff to get clean data and direct Rivet access.</li>
+      <li>Data lives across different systems, some of which are invisible to us.</li>
+      <li>We should expect data to be messy and hard to understand (no schema headers, duplicated and mismatched codes, no data dictionary).</li>
+    </ul>
+    <p class="label forward">Go-forward learnings</p>
+    <ul>
+      <li>Push for direct system access early; it beats manual handoffs and lets us encode the ontology at the source. <span class="owner">Sean / Tech Lead</span></li>
+      <li>Build a repeatable approach for messy data (schema inference, code de-duplication, a working data dictionary). <span class="owner">Sean</span></li>
+    </ul>
+  </div>
+
+  <h2 class="section"><span class="num">2</span>Early access to domain expertise distills the insights that matter.</h2>
+  <div class="card">
+    <p class="label happened">What happened</p>
+    <ul>
+      <li>Domain expert was engaged late, but once she leaned in Rebecca could point us to the numbers that matter.</li>
+      <li>Surfacing "leaks" can put the expert's own work on the line, so our recommendations can land as extra work rather than help.</li>
+    </ul>
+    <p class="label forward">Go-forward learnings</p>
+    <ul>
+      <li>Engage the client's domain expert early; hire internal domain experts long-term. <span class="owner">Functional Lead / Emily</span></li>
+      <li>Run a discovery call up front to assess AI maturity, prioritize workflows, and review tools already evaluated. <span class="owner">Functional Lead</span></li>
+      <li>Embed a feedback loop with the expert, both into the product and into a pre-set cadence. <span class="owner">Functional Lead / all</span></li>
+      <li>Secure buy-in and a cooperative working relationship to ease any sense that we are auditing their work. <span class="owner">all</span></li>
+    </ul>
+  </div>
+
+  <h2 class="section"><span class="num">3</span>Scope to the right number, not the biggest number.</h2>
+  <div class="card">
+    <p class="label happened">What happened</p>
+    <ul>
+      <li>Scope crept from PT pre-auth to a full RCM audit, straining the client's bandwidth and trust.</li>
+    </ul>
+    <p class="label forward">Go-forward learnings</p>
+    <ul>
+      <li>Narrow insights to 2 or 3 workflow-mapped priorities, connecting the worklist to the actual workflow with agentic tool recommendations. <span class="owner">Emily</span></li>
+      <li>Solve the problem the client actually asked for, then expand scope deliberately from there. <span class="owner">Emily</span></li>
+    </ul>
+  </div>
+
+  <h2 class="section"><span class="num">4</span>Define task-level ownership and align at kickoff.</h2>
+  <div class="card">
+    <p class="label happened">What happened</p>
+    <ul>
+      <li>Customer workflow ownership, customer technical expectations, and accountability were loosely defined.</li>
+      <li>The plan tracked timeline, but not task-level accountability.</li>
+    </ul>
+    <p class="label forward">Go-forward learnings</p>
+    <ul>
+      <li>Establish a task-level RACI at kickoff, with named technical and functional leads matched to client counterparts. <span class="owner">Emily</span></li>
+    </ul>
+  </div>
+
+  <h2 class="section"><span class="num">5</span>Our capture stack is the edge; manage source-system limits.</h2>
+  <div class="card">
+    <p class="label happened">What happened</p>
+    <ul>
+      <li>Our workflow- and conversation-capture tools, plus ontology encoding, were stood up quickly and are repeatable across engagements.</li>
+    </ul>
+    <p class="label forward">Go-forward learnings</p>
+    <ul>
+      <li>Embed iterative loops in our capture tooling to build and confirm confidence in our understanding. <span class="owner">Sean</span></li>
+      <li>Treat recurring tooling gaps (e.g., no workflow or queue layer) as product wedges, not just obstacles. <span class="owner">Sean</span></li>
+    </ul>
+  </div>
+
+  <p class="footer">Found.ai &middot; Confidential</p>
+
+</div>
+</body>
+</html>
